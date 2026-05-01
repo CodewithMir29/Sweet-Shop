@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dita Sweet House — Peshawar Since 1950</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Crimson+Pro:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Noto+Nastaliq+Urdu&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ========== LOADER ========== -->
+  <div id="loader">
+    <div class="loader-inner">
+      <div class="loader-ornament">✦</div>
+      <p class="loader-text">Dita Sweet House</p>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav id="navbar">
+    <div class="nav-logo">
+      <span class="logo-icon">✦</span>
+      <span class="logo-text">Dita Sweet House</span>
+      <span class="logo-urdu">دیتا سویٹ ہاؤس</span>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" class="nav-link">Home</a></li>
+      <li><a href="#about" class="nav-link">Our Story</a></li>
+      <li><a href="#menu" class="nav-link">Menu</a></li>
+      <!-- <li><a href="#gallery" class="nav-link">Gallery</a></li> -->
+      <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <section id="home" class="hero">
+    <div class="hero-bg-pattern"></div>
+    <div class="hero-content">
+      <p class="hero-since">Est. 1950 — Namak Mandi, Peshawar</p>
+      <h1 class="hero-title">
+        <span class="hero-line1">The Taste of</span>
+        <span class="hero-line2">Old Peshawar</span>
+      </h1>
+      <p class="hero-subtitle">Handcrafted traditional sweets & breakfast, made fresh every morning — just as they have been for over 70 years.</p>
+      <div class="hero-cta">
+        <a href="#menu" class="btn-primary">Explore Our Menu</a>
+        <a href="#about" class="btn-secondary">Our Story</a>
+      </div>
+      <div class="hero-badges">
+        <div class="badge"><span class="badge-num">70+</span><span class="badge-label">Years of Legacy</span></div>
+        <div class="badge-divider">✦</div>
+        <div class="badge"><span class="badge-num">100%</span><span class="badge-label">Fresh Daily</span></div>
+        <div class="badge-divider">✦</div>
+        <div class="badge"><span class="badge-num">Halal</span><span class="badge-label">Certified</span></div>
+      </div>
+    </div>
+    <div class="hero-image-side">
+      <div class="hero-img-frame">
+        <img
+          src="./assets/Gajar-Ka-Halwa-2-1.jpg"
+          alt="Traditional Pakistani Sweets"
+          class="hero-img"
+        />
+        <div class="hero-img-tag">Gajar Ka Halwa — Our Signature</div>
+      </div>
+      <div class="floating-card fc1">
+        <span class="fc-icon">🌅</span>
+        <span>Fresh Breakfast<br/>from 7 AM</span>
+      </div>
+      <div class="floating-card fc2">
+        <span class="fc-icon">⭐</span>
+        <span>Peshawari<br/>Favourite</span>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Scroll to explore</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- ========== MARQUEE ========== -->
+  <div class="marquee-wrap">
+    <div class="marquee-track">
+      <span>Gajar Ka Halwa</span>
+      <span class="dot">✦</span>
+      <span>Halwa Puri</span>
+      <span class="dot">✦</span>
+      <span>Peshawari Murabba</span>
+      <span class="dot">✦</span>
+      <span>Special Kheer</span>
+      <span class="dot">✦</span>
+      <span>Soft Rasmalai</span>
+      <span class="dot">✦</span>
+      <span>Fresh Mithai</span>
+      <span class="dot">✦</span>
+      <span>Gulab Jamun</span>
+      <span class="dot">✦</span>
+      <span>Barfi</span>
+      <span class="dot">✦</span>
+      <span>Gajar Ka Halwa</span>
+      <span class="dot">✦</span>
+      <span>Halwa Puri</span>
+      <span class="dot">✦</span>
+      <span>Peshawari Murabba</span>
+      <span class="dot">✦</span>
+      <span>Special Kheer</span>
+      <span class="dot">✦</span>
+      <span>Soft Rasmalai</span>
+      <span class="dot">✦</span>
+      <span>Fresh Mithai</span>
+      <span class="dot">✦</span>
+      <span>Gulab Jamun</span>
+      <span class="dot">✦</span>
+      <span>Barfi</span>
+      <span class="dot">✦</span>
+    </div>
+  </div>
+
+  <!-- ========== ABOUT ========== -->
+  <section id="about" class="about reveal">
+    <div class="about-text">
+      <p class="section-tag">✦ Our Story</p>
+      <h2 class="section-title">A Legacy Born in <em>Namak Mandi</em></h2>
+      <p class="about-para">Originally known as <strong>Allah Dita Sweet House</strong>, Dita Sweet House has been a cornerstone of Peshawar's culinary heritage since <strong>1950</strong>. Nestled in the historic lanes of Namak Mandi, the old city's most vibrant food street, this beloved establishment has served generations of Peshawaris with love, warmth, and uncompromising quality.</p>
+      <p class="about-para">Every sweet is prepared using age-old recipes passed down through the family. No shortcuts, no artificial flavours — just the pure, wholesome taste of tradition. The shop opens at the crack of dawn, with morning regulars lining up for the legendary <em>Halwa Puri Nashta</em> before starting their day.</p>
+      <div class="about-pillars">
+        <div class="pillar">
+          <div class="pillar-icon">🕌</div>
+          <h4>Heritage</h4>
+          <p>Rooted in the culture of old Peshawar city</p>
+        </div>
+        <div class="pillar">
+          <div class="pillar-icon">🌿</div>
+          <h4>Freshness</h4>
+          <p>Every item made fresh each morning, no preservatives</p>
+        </div>
+        <div class="pillar">
+          <div class="pillar-icon">🤝</div>
+          <h4>Tradition</h4>
+          <p>Family recipes unchanged for over 70 years</p>
+        </div>
+      </div>
+    </div>
+    <div class="about-visual">
+      <div class="about-img-grid">
+        <img src="./assets/sweets 1.jpg" alt="Sweet shop" class="ag1 reveal-img" />
+        <img src="./assets/sweets 2.jpeg" alt="Traditional sweets" class="ag2 reveal-img" />
+        <img src="./assets/halwa prepare.webp" alt="Halwa preparation" class="ag3 reveal-img" />
+      </div>
+      <div class="about-badge-big">Since<br/><strong>1950</strong></div>
+    </div>
+  </section>
+
+  <!-- ========== MENU ========== -->
+  <section id="menu" class="menu reveal">
+    <div class="menu-header">
+      <p class="section-tag">✦ What We Serve</p>
+      <h2 class="section-title">Our Signature Menu</h2>
+      <p class="menu-intro">Every dish is crafted with love using traditional Peshawari recipes and the finest local ingredients.</p>
+    </div>
+
+    <div class="menu-tabs">
+      <button class="tab-btn active" data-cat="all">All</button>
+      <button class="tab-btn" data-cat="halwa">Halwa</button>
+      <button class="tab-btn" data-cat="breakfast">Breakfast</button>
+      <button class="tab-btn" data-cat="mithai">Mithai</button>
+      <button class="tab-btn" data-cat="dairy">Dairy Sweets</button>
+    </div>
+
+    <div class="menu-grid" id="menuGrid">
+
+      <div class="menu-card" data-cat="halwa">
+        <div class="menu-card-img-wrap">
+          <img src="./assets/Gajar-Ka-Halwa-2-1.jpg" alt="Gajar Ka Halwa" />
+          <span class="menu-tag">Signature</span>
+        </div>
+        <div class="menu-card-body">
+          <h3>Gajar Ka Halwa</h3>
+          <p>Slow-cooked carrot halwa in pure desi ghee, garnished with dry fruits. Our most beloved dish since day one.</p>
+          <div class="menu-footer">
+            <span class="price">Rs. 180 / plate</span>
+            <span class="menu-badge">🔥 Best Seller</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card" data-cat="breakfast">
+        <div class="menu-card-img-wrap">
+          <img src="./assets/HalwaPuriNashtaPic1.jpeg" alt="Halwa Puri" />
+          <span class="menu-tag">Breakfast</span>
+        </div>
+        <div class="menu-card-body">
+          <h3>Halwa Puri Nashta</h3>
+          <p>The classic Peshawari breakfast — crispy puri with rich suji halwa and chana masala. Served hot from 7 AM.</p>
+          <div class="menu-footer">
+            <span class="price">Rs. 150 / plate</span>
+            <span class="menu-badge">🌅 Morning Special</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card" data-cat="dairy">
+        <div class="menu-card-img-wrap">
+          <img src="./assets/Rasmalai-500x375.jpg" alt="Rasmalai" />
+        </div>
+        <div class="menu-card-body">
+          <h3>Soft Rasmalai</h3>
+          <p>Pillowy soft paneer dumplings soaked in saffron-scented milk, chilled and garnished with pistachios.</p>
+          <div class="menu-footer">
+            <span class="price">Rs. 120 / piece</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card" data-cat="dairy">
+        <div class="menu-card-img-wrap">
+          <img src="./assets/SoojiKheerPic2.jpeg" alt="Special Kheer" />
+        </div>
+        <div class="menu-card-body">
+          <h3>Special Kheer</h3>
+          <p>Creamy rice pudding slow-cooked in full-fat milk with cardamom, rose water and a dusting of ground nuts.</p>
+          <div class="menu-footer">
+            <span class="price">Rs. 100 / bowl</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card" data-cat="mithai">
+        <div class="menu-card-img-wrap">
+          <img src="./assets/murabba.jpg" alt="Peshawari Murabba" />
+          <span class="menu-tag">Local Favourite</span>
+        </div>
+        <div class="menu-card-body">
+          <h3>Peshawari Murabba</h3>
+          <p>Fruit preserves made in the old Peshawari tradition — sweet, fragrant and utterly unique to our kitchen.</p>
+          <div class="menu-footer">
+            <span class="price">Rs. 90 / serving</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card" data-cat="mithai">
+        <div class="menu-card-img-wrap">
+          <img src="./assets/gulab-jamun-featured-1.jpg" alt="Gulab Jamun" />
+        </div>
+        <div class="menu-card-body">
+          <h3>Gulab Jamun</h3>
+          <p>Fried milk-solid dumplings soaked in rose-flavoured syrup, served warm or chilled.</p>
+          <div class="menu-footer">
+            <span class="price">Rs. 80 / piece</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card" data-cat="halwa">
+        <div class="menu-card-img-wrap">
+          <img src="./assets/suji-halwa-recipe.webp" alt="Sooji Halwa" />
+        </div>
+        <div class="menu-card-body">
+          <h3>Sooji Ka Halwa</h3>
+          <p>Semolina halwa slow-roasted in ghee with sugar and cardamom — a timeless comfort sweet.</p>
+          <div class="menu-footer">
+            <span class="price">Rs. 100 / plate</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card" data-cat="mithai">
+        <div class="menu-card-img-wrap">
+          <img src="./assets/milk-powder-burfi4.webp" alt="Barfi" />
+        </div>
+        <div class="menu-card-body">
+          <h3>Traditional Barfi</h3>
+          <p>Milk-based fudge squares in multiple flavours — plain, pistachio, and coconut — cut fresh daily.</p>
+          <div class="menu-footer">
+            <span class="price">Rs. 70 / piece</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========== EXPERIENCE STRIP ========== -->
+  <section class="exp-strip reveal">
+    <div class="exp-item">
+      <img src="./assets/sweets making.webp" alt="Making sweets" />
+      <div class="exp-overlay">
+        <h3>Made Fresh Every Dawn</h3>
+        <p>Our kitchen wakes before the city does</p>
+      </div>
+    </div>
+    <div class="exp-item">
+      <img src="./assets/desi ghee.webp" alt="Desi ghee sweets" />
+      <div class="exp-overlay">
+        <h3>Pure Desi Ghee</h3>
+        <p>No compromises on quality, ever</p>
+      </div>
+    </div>
+    <div class="exp-item">
+      <img src="./assets/food warmth.jpg" alt="Peshawar food culture" />
+      <div class="exp-overlay">
+        <h3>Peshawari Warmth</h3>
+        <p>Every bite carries 70 years of love</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== GALLERY ==========
+  <section id="gallery" class="gallery reveal">
+    <div class="menu-header">
+      <p class="section-tag">✦ Visual Feast</p>
+      <h2 class="section-title">From Our Kitchen</h2>
+    </div>
+    <div class="gallery-mosaic">
+      <div class="gm-item gm-big">
+        <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?w=800&q=80" alt="Gajar Halwa" />
+      </div>
+      <div class="gm-item">
+        <img src="https://images.unsplash.com/photo-1574966739987-65b4d1c8b8c3?w=500&q=80" alt="Pakistani Mithai" />
+      </div>
+      <div class="gm-item">
+        <img src="https://images.unsplash.com/photo-1571197190158-7ed96b6d5c14?w=500&q=80" alt="Rasmalai" />
+      </div>
+      <div class="gm-item gm-wide">
+        <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=800&q=80" alt="Sweet shop interior" />
+      </div>
+      <div class="gm-item">
+        <img src="https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=500&q=80" alt="Halwa Puri" />
+      </div>
+      <div class="gm-item">
+        <img src="https://images.unsplash.com/photo-1587132137056-bfbf0166836e?w=500&q=80" alt="Kheer" />
+      </div>
+    </div>
+  </section> -->
+
+  <!-- ========== TESTIMONIALS ========== -->
+  <section id="testimonials" class="testimonials reveal">
+    <div class="menu-header">
+      <p class="section-tag">✦ What People Say</p>
+      <h2 class="section-title">Loved by Generations</h2>
+    </div>
+    <div class="testimonials-carousel" id="testimonialsCarousel">
+      <div class="tcard active">
+        <div class="tcard-quote">"</div>
+        <p>The only house where you can have quality and fresh sweets. The Gajar Ka Halwa here is unlike anything else in Peshawar. A true institution.</p>
+        <div class="tcard-author">
+          <div class="tcard-avatar">NA</div>
+          <div>
+            <strong>Najaf Ali</strong>
+            <span>Peshawar City</span>
+          </div>
+          <div class="stars">★★★★★</div>
+        </div>
+      </div>
+      <div class="tcard">
+        <div class="tcard-quote">"</div>
+        <p>Good bakery in Peshawar city, famous for Halwa and other specialities. Located in the city and easily accessible. The taste is authentic and unforgettable.</p>
+        <div class="tcard-author">
+          <div class="tcard-avatar">FK</div>
+          <div>
+            <strong>Fazle Mabood Khalil</strong>
+            <span>Peshawar</span>
+          </div>
+          <div class="stars">★★★★★</div>
+        </div>
+      </div>
+      <div class="tcard">
+        <div class="tcard-quote">"</div>
+        <p>Old and traditional sweet place. Nice taste and best sweet house. Morning breakfast with Peshawari Halwa Puri — this is what Peshawar tastes like.</p>
+        <div class="tcard-author">
+          <div class="tcard-avatar">SS</div>
+          <div>
+            <strong>Shaheen Shah</strong>
+            <span>KPK</span>
+          </div>
+          <div class="stars">★★★★★</div>
+        </div>
+      </div>
+      <div class="tcard">
+        <div class="tcard-quote">"</div>
+        <p>Had the Gajar Ka Halwa and I really liked it. Very old sweet house that has preserved its charm and quality through decades. Highly recommended!</p>
+        <div class="tcard-author">
+          <div class="tcard-avatar">MK</div>
+          <div>
+            <strong>Muhammad Kamran</strong>
+            <span>Peshawar</span>
+          </div>
+          <div class="stars">★★★★★</div>
+        </div>
+      </div>
+    </div>
+    <div class="carousel-dots" id="carouselDots"></div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section id="contact" class="contact reveal">
+    <div class="contact-left">
+      <p class="section-tag">✦ Find Us</p>
+      <h2 class="section-title">Visit Our Shop</h2>
+      <div class="contact-details">
+        <div class="cd-item">
+          <div class="cd-icon">📍</div>
+          <div>
+            <strong>Address</strong>
+            <p>Namak Mandi Rd, Mohallah Muhammad Dad,<br/>Namak Mandi, Peshawar, KPK, Pakistan</p>
+          </div>
+        </div>
+        <div class="cd-item">
+          <div class="cd-icon">🕐</div>
+          <div>
+            <strong>Opening Hours</strong>
+            <p>Every Day: 7:00 AM – 12:00 Midnight</p>
+          </div>
+        </div>
+        <div class="cd-item">
+          <div class="cd-icon">📞</div>
+          <div>
+            <strong>Phone</strong>
+            <p>(091) 2214691</p>
+          </div>
+        </div>
+      </div>
+      <div class="contact-note">
+        <span>💡</span>
+        <p>Tip: Visit early morning for the freshest Halwa Puri Nashta — it sells out fast!</p>
+      </div>
+    </div>
+    <div class="contact-right">
+      <div class="contact-form-wrap">
+        <h3>Send Us a Message</h3>
+        <div class="form-group">
+          <label>Your Name</label>
+          <input type="text" id="formName" placeholder="e.g. Ahmad Khan" />
+        </div>
+        <div class="form-group">
+          <label>Email Address</label>
+          <input type="email" id="formEmail" placeholder="your@email.com" />
+        </div>
+        <div class="form-group">
+          <label>Message</label>
+          <textarea id="formMsg" rows="4" placeholder="Bulk orders, catering, or just want to say hello?"></textarea>
+        </div>
+        <button class="btn-primary full-btn" id="formSubmit">Send Message ✦</button>
+        <p class="form-success" id="formSuccess">✅ Thank you! We'll get back to you soon.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <p class="footer-logo">✦ Dita Sweet House</p>
+        <p class="footer-urdu">دیتا سویٹ ہاؤس</p>
+        <p class="footer-tagline">Serving the taste of old Peshawar since 1950.</p>
+      </div>
+      <div class="footer-links-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">Our Story</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-links-col">
+        <h4>Our Specialities</h4>
+        <ul>
+          <li>Gajar Ka Halwa</li>
+          <li>Halwa Puri Nashta</li>
+          <li>Peshawari Murabba</li>
+          <li>Special Kheer</li>
+          <li>Soft Rasmalai</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2024 Dita Sweet House, Namak Mandi, Peshawar. All Rights Reserved.</p>
+      <p>Made with <span style="color:var(--accent)">♥</span> for Peshawar's sweetest legacy</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
